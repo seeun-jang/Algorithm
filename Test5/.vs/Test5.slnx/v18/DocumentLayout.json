@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Algorithm\\Test5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E3A2DB7-DEA9-40E6-8198-1D9CB25CF647}|Test5.vcxproj|C:\\Algorithm\\Test5\\Test5.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E3A2DB7-DEA9-40E6-8198-1D9CB25CF647}|Test5.vcxproj|solutionrelative:Test5.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test5.c",
+              "DocumentMoniker": "C:\\Algorithm\\Test5\\Test5.c",
+              "RelativeDocumentMoniker": "Test5.c",
+              "ToolTip": "C:\\Algorithm\\Test5\\Test5.c",
+              "RelativeToolTip": "Test5.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-04-06T05:46:06.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
