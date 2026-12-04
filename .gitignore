@@ -12,3 +12,16 @@ Thumbs.db
 
 # 로그 파일
 *.log
+# build outputs (Visual Studio / IntelliJ)
+x64/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+out/
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.exe
+*.class
+desktop.ini
